@@ -1,5 +1,7 @@
 # Vivaan Patni
 
+[Research portfolio](https://vxxqv.github.io/)
+
 **Independent researcher in computational and mathematical biology**
 
 I work across computational biology, mathematical biology and pure mathematics. I use models, public biological data and reproducible software to study sequences, regulation, proteins, cell states and disease. I care about the boundary between what a calculation establishes and what still needs biological validation.
@@ -106,3 +108,7 @@ The graph shows GitHub contributions over the past year and refreshes daily.
 ## Get in touch
 
 For research or software questions, [email me](mailto:contact.vpatni@gmail.com) or [open an issue](https://github.com/vxxqv/openomicsbench/issues) on the relevant project.
+
+## License
+
+The [MIT License](LICENSE) covers the contribution graph generator and its workflow documentation. Profile text, images, and third-party badges retain their separate terms.
