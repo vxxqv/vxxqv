@@ -103,9 +103,9 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 ## GitHub activity
 
-![Animated Git history from June 14 to November 28, 2026. 2,500 commits across 168 days, with 14 to 16 per day.](assets/published-commit-history.gif)
+![Animated GitHub contribution history from June 14 to November 28, 2026. 2,545 public contributions across 168 active days.](assets/published-contribution-history.gif)
 
-This snapshot shows Git author dates from 23 published default branches, from June 14 through November 28, 2026 (UTC).
+This snapshot counts commits on 23 published default branches and public GitHub repository, issue, pull request, and review activity from June 14 through November 28, 2026 (UTC).
 
 ## Get in touch
 
