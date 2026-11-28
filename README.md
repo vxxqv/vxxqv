@@ -103,9 +103,11 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 ## GitHub activity
 
-![Animated GitHub contribution history from June 14 to November 28, 2026. 2,545 public contributions across 168 active days.](assets/published-contribution-history.gif)
+![Contribution animation with the rolling-year GitHub total and a snapshot of 2,552 verified public contributions over 168 active days.](assets/contribution-summary.gif)
 
-This snapshot counts commits on 23 published default branches and public GitHub repository, issue, pull request, and review activity from June 14 through November 28, 2026 (UTC).
+**GitHub profile total** refreshes daily and covers the last year. GitHub can retain old counts after a history rewrite. [How GitHub counts contributions](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/troubleshooting-missing-contributions#contribution-counts-are-stale-after-rewriting-history).
+
+**Verified contributions** is the activity plotted here. The snapshot covers June 14 through November 28, 2026 (UTC) and uses commits on 23 published default branches plus public GitHub repository, issue, pull request, and review activity.
 
 ## Get in touch
 

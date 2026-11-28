@@ -3,6 +3,8 @@ from datetime import date, datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
+import re
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 from PIL import Image, ImageDraw, ImageFont
@@ -72,6 +74,16 @@ def read_calendar(token, login):
     return days
 
 
+def profile_total_from_html(html):
+    total = re.search(
+        r'(?is)id="js-contribution-activity-description"[^>]*>\s*([0-9,]+)\s+contributions?\s+in the last year',
+        html,
+    )
+    if not total:
+        raise ValueError("GitHub's public contribution total is missing from the profile")
+    return int(total.group(1).replace(",", ""))
+
+
 def positions(days):
     first = date.fromisoformat(days[0]["date"])
     sunday = first - timedelta(days=(first.weekday()+1)%7)
@@ -87,16 +99,20 @@ def streak(counts):
     return longest
 
 
-def draw_frame(days, shown, fonts):
+def draw_frame(days, shown, fonts, title, count_label, source, profile_total):
     headline, large, label, small = fonts
     pairs, weeks = positions(days)
     image = Image.new("RGB",(WIDTH,HEIGHT),BG)
     draw = ImageDraw.Draw(image)
     draw.rounded_rectangle((14,14,WIDTH-15,HEIGHT-15), 22, fill=PANEL, outline="#467364", width=2)
-    draw.text((42,31), "GitHub activity", fill=TEXT, font=headline)
-    draw.text((42,79), f"{days[0]['date']}  to  {days[-1]['date']}", fill=MUTED, font=small)
+    draw.text((42,31), title, fill=TEXT, font=headline)
+    dates = f"{days[0]['date']} to {days[-1]['date']}"
+    date_label = f"Verified snapshot · {dates}" if profile_total is not None else dates
+    draw.text((42,73), date_label, fill=MUTED, font=small)
+    if profile_total is not None:
+        draw.text((42,94), f"GitHub profile total · {profile_total:,} in the last year", fill=ACCENT, font=small)
     counts = [d["contributionCount"] for d in days]
-    stats = ((f"{sum(counts):,}","contributions"), (str(sum(c>0 for c in counts)),"active days"),
+    stats = ((f"{sum(counts):,}",count_label), (str(sum(c>0 for c in counts)),"active days"),
              (str(streak(counts)),"best streak · days"))
     for (number,caption), x in zip(stats,(621,782,927),strict=True):
         draw.text((x,35),number,fill=ACCENT,font=large)
@@ -132,7 +148,7 @@ def draw_frame(days, shown, fonts):
             height = max(1, round(68*total/max_total))
             x = int(grid_x+column*step)
             draw.rounded_rectangle((x,chart_base-height,x+square-1,chart_base),2,fill="#4EB389")
-    draw.text((42,448),"Source · GitHub contribution calendar",fill=MUTED,font=small)
+    draw.text((42,448),source,fill=MUTED,font=small)
     x = WIDTH-220
     draw.text((x-41,448),"Less",fill=MUTED,font=small)
     for i,color in enumerate(CELLS.values()):
@@ -141,12 +157,13 @@ def draw_frame(days, shown, fonts):
     return image
 
 
-def save(days, output):
+def save(days, output, *, title="GitHub activity", count_label="contributions",
+         source="Source · GitHub contribution calendar", profile_total=None):
     if not days:
         raise ValueError("The calendar is empty")
     fonts = (font(31,True),font(32,True),font(18,True),font(13))
     reveals = sorted({round(i*len(days)/18) for i in range(1,19)})
-    frames = [draw_frame(days,n,fonts).quantize(colors=128) for n in reveals]
+    frames = [draw_frame(days,n,fonts,title,count_label,source,profile_total).quantize(colors=128) for n in reveals]
     output.parent.mkdir(parents=True,exist_ok=True)
     frames[0].save(output,format="GIF",save_all=True,append_images=frames[1:],
                    duration=[90]*(len(frames)-1)+[4000],loop=0,disposal=2,optimize=True)
@@ -157,11 +174,25 @@ def save(days, output):
 
 
 def main():
-    token = os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
-    if not token:
-        raise SystemExit("Set GITHUB_TOKEN to read the calendar")
-    output = Path(os.environ["CALENDAR_OUTPUT"]) if "CALENDAR_OUTPUT" in os.environ else ROOT/"assets"/"contributions-v2.gif"
-    save(read_calendar(token,os.getenv("GITHUB_USERNAME","vxxqv")),output)
+    login = os.getenv("GITHUB_USERNAME", "vxxqv")
+    assets = Path(os.environ.get("CALENDAR_ASSETS", ROOT / "assets"))
+    snapshot = assets / "verified-contribution-days.json"
+    if snapshot.is_file():
+        days = json.loads(snapshot.read_text(encoding="utf-8"))
+        request = Request(f"https://github.com/users/{quote(login, safe='')}/contributions",
+                          headers={"User-Agent": "profile-calendar-refresh", "Accept-Language": "en-US"})
+        with urlopen(request, timeout=30) as response:
+            profile_total = profile_total_from_html(response.read().decode("utf-8"))
+        output = Path(os.environ.get("CALENDAR_OUTPUT", assets / "contribution-summary.gif"))
+        save(days, output, title="GitHub contributions", count_label="verified contributions",
+             source="Chart · published Git commits and public GitHub activity (UTC)", profile_total=profile_total)
+        print(f"GitHub profile total: {profile_total:,}")
+    else:
+        token = os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
+        if not token:
+            raise SystemExit("Set GITHUB_TOKEN to read the calendar")
+        output = Path(os.environ.get("CALENDAR_OUTPUT", assets / "contributions-v2.gif"))
+        save(read_calendar(token, login), output)
 
 
 if __name__ == "__main__":
