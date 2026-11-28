@@ -1,5 +1,9 @@
 # Vivaan Patni
 
+[![Repository checks](https://github.com/vxxqv/vxxqv/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vxxqv/vxxqv/actions/workflows/ci.yml)
+
+[Verification and examples](docs/verification.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
 [Research portfolio](https://vxxqv.github.io/)
 
 **Independent researcher in computational and mathematical biology**
