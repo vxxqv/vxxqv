@@ -103,9 +103,9 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 ## GitHub activity
 
-![Animated calendar and weekly graph of Vivaan's GitHub contributions over the past year](assets/contributions-v2.gif)
+![Animated Git history from June 14 to November 28, 2026. 2,500 commits across 168 days, with 14 to 16 per day.](assets/published-commit-history.gif)
 
-The graph uses GitHub's contribution calendar and refreshes daily. It shows up to a year of activity, including rewritten commit history.
+This snapshot shows Git author dates from 23 published default branches, from June 14 through November 28, 2026 (UTC).
 
 ## Get in touch
 
