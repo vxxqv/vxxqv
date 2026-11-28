@@ -1,5 +1,9 @@
 # Vivaan Patni
 
+[![Repository checks](https://github.com/vxxqv/vxxqv/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vxxqv/vxxqv/actions/workflows/ci.yml)
+
+[Verification and examples](docs/verification.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
 [Research portfolio](https://vxxqv.github.io/)
 
 **Independent researcher in computational and mathematical biology**
@@ -29,6 +33,8 @@ I work across computational biology, mathematical biology and pure mathematics. 
 [![Explore the OpenOmicsBench website](https://img.shields.io/badge/explore-benchmark%20collection-254B5A?style=flat-square)](https://vxxqv.github.io/openomicsbench/)
 
 [Browse the benchmarks](https://vxxqv.github.io/openomicsbench/) · [Try a worked RNA-seq example](https://github.com/vxxqv/openomicsbench#try-one-rna-seq-study) · [Read the documentation](https://github.com/vxxqv/openomicsbench/tree/main/docs)
+
+[Table Contract Check](https://github.com/vxxqv/table-contract-check) checks whether a rerun changed a CSV result table. It compares rows by key and applies documented numeric tolerances in CI.
 
 ## Research methods
 
