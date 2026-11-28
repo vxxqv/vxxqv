@@ -4,6 +4,8 @@
 
 **Independent researcher in computational and mathematical biology**
 
+Dubai, UAE
+
 I work across computational biology, mathematical biology and pure mathematics. I use models, public biological data and reproducible software to study sequences, regulation, proteins, cell states and disease. I care about the boundary between what a calculation establishes and what still needs biological validation.
 
 ## Research
