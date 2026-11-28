@@ -1,7 +1,5 @@
-"""Render an animated GitHub contribution graph from GitHub's own calendar."""
-
-from __future__ import annotations
-
+"""Render the public GitHub contribution calendar as a short animated card."""
+from datetime import date, datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
@@ -11,131 +9,159 @@ from PIL import Image, ImageDraw, ImageFont
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "assets" / "contributions.gif"
-USERNAME = os.environ.get("GITHUB_USERNAME", "vxxqv")
-TOKEN = os.environ.get("GITHUB_TOKEN")
-
-WIDTH, HEIGHT = 1000, 326
-LEFT, TOP, PITCH, CELL = 42, 115, 17, 12
-BACKGROUND = "#0C1520"
-PANEL = "#142330"
-MUTED = "#91A8B5"
-PALETTE = {
-    "NONE": "#1D303A",
-    "FIRST_QUARTILE": "#1D5D59",
-    "SECOND_QUARTILE": "#237F73",
-    "THIRD_QUARTILE": "#2BAB90",
-    "FOURTH_QUARTILE": "#69E0B8",
+WIDTH, HEIGHT = 1120, 486
+PANEL = "#142C26"
+BG = "#0C211B"
+TEXT = "#EDF7F1"
+MUTED = "#A6C4B6"
+ACCENT = "#91F1C7"
+CELLS = {
+    "NONE": "#29423A",
+    "FIRST_QUARTILE": "#265B48",
+    "SECOND_QUARTILE": "#31785D",
+    "THIRD_QUARTILE": "#4AA37D",
+    "FOURTH_QUARTILE": "#91F1C7",
 }
 
 
-def font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
-    names = (
-        ["C:/Windows/Fonts/arialbd.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
-        if bold
-        else ["C:/Windows/Fonts/arial.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
+def font(size, bold=False):
+    candidates = (
+        ["DejaVuSans-Bold.ttf", "segoeuib.ttf", "Arial Bold.ttf"] if bold
+        else ["DejaVuSans.ttf", "segoeui.ttf", "Arial.ttf"]
     )
-    for name in names:
-        if Path(name).exists():
+    for name in candidates:
+        try:
             return ImageFont.truetype(name, size)
-    return ImageFont.load_default()
+        except OSError:
+            pass
+    return ImageFont.load_default(size=size)
 
 
-def get_calendar() -> dict:
-    if not TOKEN:
-        raise SystemExit("Set GITHUB_TOKEN to read the contribution calendar.")
-    query = """query($login: String!) {
-      user(login: $login) {
-        contributionsCollection {
+def call_github(token, query, values):
+    payload = json.dumps({"query": query, "variables": values}).encode()
+    req = Request("https://api.github.com/graphql", data=payload, headers={
+        "Authorization": "Bearer " + token, "Content-Type": "application/json",
+        "User-Agent": "profile-calendar-refresh",
+    })
+    with urlopen(req, timeout=30) as stream:
+        response = json.load(stream)
+    if response.get("errors"):
+        raise RuntimeError("GitHub calendar query failed: " + response["errors"][0]["message"])
+    return response["data"]["user"]
+
+
+def read_calendar(token, login):
+    account = call_github(token, "query($login:String!){user(login:$login){createdAt}}", {"login": login})
+    now = datetime.now(timezone.utc)
+    first = max(date.fromisoformat(account["createdAt"][:10]), now.date()-timedelta(days=364))
+    calendar = call_github(token, """
+    query($login:String!, $start:DateTime!, $end:DateTime!) {
+      user(login:$login) {
+        contributionsCollection(from:$start,to:$end) {
           contributionCalendar {
-            totalContributions
-            weeks {
-              contributionDays { date contributionCount contributionLevel }
-            }
+            weeks { contributionDays { date contributionCount contributionLevel } }
           }
         }
       }
-    }"""
-    payload = json.dumps({"query": query, "variables": {"login": USERNAME}}).encode()
-    request = Request(
-        "https://api.github.com/graphql",
-        data=payload,
-        headers={
-            "Authorization": f"Bearer {TOKEN}",
-            "Content-Type": "application/json",
-            "User-Agent": "vxxqv-profile-contribution-graph",
-        },
-    )
-    with urlopen(request, timeout=30) as response:
-        result = json.load(response)
-    if result.get("errors"):
-        raise RuntimeError(result["errors"])
-    return result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    }""", {"login": login, "start": str(first)+"T00:00:00Z", "end": now.isoformat()})
+    days = [d for w in calendar["contributionsCollection"]["contributionCalendar"]["weeks"]
+            for d in w["contributionDays"] if first <= date.fromisoformat(d["date"]) <= now.date()]
+    expected = [str(first + timedelta(days=i)) for i in range((now.date()-first).days+1)]
+    if [d["date"] for d in days] != expected:
+        raise ValueError("GitHub returned a missing or duplicated calendar date")
+    return days
 
 
-def render(calendar: dict, reveal: int) -> Image.Image:
-    image = Image.new("RGB", (WIDTH, HEIGHT), BACKGROUND)
+def positions(days):
+    first = date.fromisoformat(days[0]["date"])
+    sunday = first - timedelta(days=(first.weekday()+1)%7)
+    pairs = [divmod((date.fromisoformat(item["date"])-sunday).days,7) for item in days]
+    return pairs, pairs[-1][0]+1
+
+
+def streak(counts):
+    longest = running = 0
+    for count in counts:
+        running = running + 1 if count else 0
+        longest = max(longest, running)
+    return longest
+
+
+def draw_frame(days, shown, fonts):
+    headline, large, label, small = fonts
+    pairs, weeks = positions(days)
+    image = Image.new("RGB",(WIDTH,HEIGHT),BG)
     draw = ImageDraw.Draw(image)
-    draw.rounded_rectangle((9, 9, WIDTH - 10, HEIGHT - 10), radius=18, outline="#2D4750", width=2)
-    draw.text((42, 30), "GITHUB CONTRIBUTIONS", fill="#E9F6F2", font=font(25, bold=True))
-    draw.text((43, 65), "The past year, week by week", fill=MUTED, font=font(17))
-    draw.text((772, 30), f"{calendar['totalContributions']:,}", fill="#69E0B8", font=font(36, bold=True))
-    draw.text((774, 74), "contributions", fill=MUTED, font=font(16))
-
-    weeks = calendar["weeks"][-53:]
-    draw.text((42, 96), "SUN", fill=MUTED, font=font(11))
-    draw.text((42, 130), "TUE", fill=MUTED, font=font(11))
-    draw.text((42, 164), "THU", fill=MUTED, font=font(11))
-    x0 = 78
-    totals = []
-    for wi, week in enumerate(weeks):
-        totals.append(sum(day["contributionCount"] for day in week["contributionDays"]))
-        for di, day in enumerate(week["contributionDays"]):
-            x, y = x0 + wi * PITCH, TOP + di * PITCH
-            level = day["contributionLevel"]
-            color = PALETTE[level] if wi < reveal else PANEL
-            draw.rounded_rectangle((x, y, x + CELL, y + CELL), radius=3, fill=color)
-        if wi == reveal - 1 and reveal < len(weeks):
-            x = x0 + wi * PITCH
-            draw.rounded_rectangle((x - 3, TOP - 4, x + CELL + 3, TOP + 6 * PITCH + CELL + 4), radius=5, outline="#9DF6D4", width=2)
-
-    # A true weekly-total trace beneath the calendar, revealed with the grid.
-    draw.text((42, 249), "WEEKLY ACTIVITY", fill=MUTED, font=font(12, bold=True))
-    max_total = max(totals, default=1) or 1
-    points = []
-    for wi, total in enumerate(totals):
-        x = x0 + wi * PITCH + CELL // 2
-        y = 303 - round((total / max_total) * 45)
-        points.append((x, y))
-    draw.line((x0, 304, x0 + (len(weeks) - 1) * PITCH + CELL, 304), fill="#29424A", width=1)
-    if reveal > 1:
-        draw.line(points[:reveal], fill="#42CDA7", width=3, joint="curve")
-    if reveal:
-        x, y = points[min(reveal, len(points)) - 1]
-        draw.ellipse((x - 5, y - 5, x + 5, y + 5), fill="#A5F9D9")
+    draw.rounded_rectangle((14,14,WIDTH-15,HEIGHT-15), 22, fill=PANEL, outline="#467364", width=2)
+    draw.text((42,31), "GitHub activity", fill=TEXT, font=headline)
+    draw.text((42,79), f"{days[0]['date']}  to  {days[-1]['date']}", fill=MUTED, font=small)
+    counts = [d["contributionCount"] for d in days]
+    stats = ((f"{sum(counts):,}","contributions"), (str(sum(c>0 for c in counts)),"active days"),
+             (str(streak(counts)),"best streak · days"))
+    for (number,caption), x in zip(stats,(621,782,927),strict=True):
+        draw.text((x,35),number,fill=ACCENT,font=large)
+        draw.text((x,77),caption,fill=MUTED,font=small)
+    draw.line((42,115,WIDTH-44,115),fill="#3C6253",width=1)
+    step = min(36, 987/weeks)
+    square = max(9, int(step)-4)
+    grid_y = 155
+    row_step = 20
+    grid_x = 75
+    months = set()
+    for i,(day,(column,row)) in enumerate(zip(days,pairs,strict=True)):
+        x = int(grid_x + column*step)
+        y = grid_y + row*row_step
+        month = day["date"][:7]
+        if month not in months:
+            months.add(month)
+            draw.text((x,128), date.fromisoformat(day["date"]).strftime("%b"), font=small, fill=MUTED)
+        color = CELLS[day["contributionLevel"]] if i < shown else "#213A31"
+        draw.rounded_rectangle((x,y,x+square-1,y+15),3,fill=color)
+    for y,day in [(grid_y+row_step,"Mon"),(grid_y+3*row_step,"Wed"),(grid_y+5*row_step,"Fri")]:
+        draw.text((42,y+1),day,font=small,fill=MUTED)
+    weekly = [0]*weeks
+    for day,(column,_) in zip(days,pairs,strict=True):
+        weekly[column] += day["contributionCount"]
+    draw.text((42,315),"Weekly totals", fill=TEXT,font=label)
+    chart_base = 425
+    draw.line((grid_x,chart_base,WIDTH-46,chart_base),fill="#4D7565")
+    max_total = max(max(weekly),1)
+    visible_week = pairs[shown-1][0] if shown else -1
+    for column,total in enumerate(weekly):
+        if column <= visible_week and total:
+            height = max(1, round(68*total/max_total))
+            x = int(grid_x+column*step)
+            draw.rounded_rectangle((x,chart_base-height,x+square-1,chart_base),2,fill="#4EB389")
+    draw.text((42,448),"Source · GitHub contribution calendar",fill=MUTED,font=small)
+    x = WIDTH-220
+    draw.text((x-41,448),"Less",fill=MUTED,font=small)
+    for i,color in enumerate(CELLS.values()):
+        draw.rounded_rectangle((x+18*i,449,x+18*i+13,462),3,fill=color)
+    draw.text((x+96,448),"More",fill=MUTED,font=small)
     return image
 
 
-def main() -> None:
-    calendar = get_calendar()
-    weeks = calendar["weeks"][-53:]
-    if not weeks or not all("contributionDays" in week for week in weeks):
-        raise RuntimeError("GitHub returned an incomplete contribution calendar")
-    steps = list(range(0, len(weeks) + 1, 2))
-    if steps[-1] != len(weeks):
-        steps.append(len(weeks))
-    frames = [render(calendar, count).quantize(colors=32) for count in steps]
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    frames[0].save(
-        OUT,
-        save_all=True,
-        append_images=frames[1:],
-        duration=[95] * (len(frames) - 1) + [1500],
-        loop=0,
-        optimize=True,
-        disposal=2,
-    )
-    print(f"Wrote {OUT} ({len(frames)} frames, {calendar['totalContributions']} contributions)")
+def save(days, output):
+    if not days:
+        raise ValueError("The calendar is empty")
+    fonts = (font(31,True),font(32,True),font(18,True),font(13))
+    reveals = sorted({round(i*len(days)/18) for i in range(1,19)})
+    frames = [draw_frame(days,n,fonts).quantize(colors=128) for n in reveals]
+    output.parent.mkdir(parents=True,exist_ok=True)
+    frames[0].save(output,format="GIF",save_all=True,append_images=frames[1:],
+                   duration=[90]*(len(frames)-1)+[4000],loop=0,disposal=2,optimize=True)
+    with Image.open(output) as check:
+        if check.size != (WIDTH,HEIGHT) or check.n_frames < 10:
+            raise ValueError("Output is incomplete")
+    print(f"Wrote {output} from {len(days)} calendar days")
+
+
+def main():
+    token = os.getenv("GITHUB_TOKEN") or os.getenv("GH_TOKEN")
+    if not token:
+        raise SystemExit("Set GITHUB_TOKEN to read the calendar")
+    output = Path(os.environ["CALENDAR_OUTPUT"]) if "CALENDAR_OUTPUT" in os.environ else ROOT/"assets"/"contributions-v2.gif"
+    save(read_calendar(token,os.getenv("GITHUB_USERNAME","vxxqv")),output)
 
 
 if __name__ == "__main__":

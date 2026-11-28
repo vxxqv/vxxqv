@@ -103,9 +103,9 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 ## GitHub activity
 
-![Animated calendar and weekly graph of Vivaan's GitHub contributions over the past year](assets/contributions.gif)
+![Animated calendar and weekly graph of Vivaan's GitHub contributions over the past year](assets/contributions-v2.gif)
 
-The graph shows GitHub contributions over the past year and refreshes daily.
+The graph uses GitHub's contribution calendar and refreshes daily. It shows up to a year of activity, including rewritten commit history.
 
 ## Get in touch
 
