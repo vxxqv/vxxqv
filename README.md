@@ -34,6 +34,8 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 [Browse the benchmarks](https://vxxqv.github.io/openomicsbench/) · [Try a worked RNA-seq example](https://github.com/vxxqv/openomicsbench#try-one-rna-seq-study) · [Read the documentation](https://github.com/vxxqv/openomicsbench/tree/main/docs)
 
+[Table Contract Check](https://github.com/vxxqv/table-contract-check) checks whether a rerun changed a CSV result table. It compares rows by key and applies documented numeric tolerances in CI.
+
 ## Research methods
 
 **Biological data and modelling**
