@@ -37,6 +37,7 @@ I work across computational biology, mathematical biology and pure mathematics. 
 ## Software and games
 
 - [Rational Route](https://vxxqv.github.io/rational-route/) is a daily puzzle about reaching an exact fraction. Play today's board or try unlimited practice. [Source](https://github.com/vxxqv/rational-route)
+- **Sturm Proof** counts distinct real roots of a polynomial on a rational interval and records the exact sign checks behind the result. [Download the Java CLI](https://github.com/vxxqv/sturm-proof/releases/latest)
 - [Table Contract Check](https://github.com/vxxqv/table-contract-check) checks whether a rerun changed a CSV result table. It compares rows by key and applies documented numeric tolerances in CI.
 
 ## Research methods
