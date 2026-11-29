@@ -120,6 +120,8 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 The bridge refreshes daily from my [public GitHub contribution calendar](https://github.com/users/vxxqv/contributions).
 
+[![vxxqv's GitHub contributions as a night sky](https://gitshine.com/card/vxxqv?layout=sky)](https://gitshine.com/stats/vxxqv)
+
 ## Get in touch
 
 For research or software questions, [email me](mailto:contact.vpatni@gmail.com) or [open an issue](https://github.com/vxxqv/openomicsbench/issues) on the relevant project.
