@@ -1,0 +1,466 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 690" role="img" aria-labelledby="title description">
+<title id="title">Contribution bridge for @vxxqv</title>
+<desc id="description">169 days from 2026-06-14 through 2026-11-29, with 4,814 contributions. Every brick stack represents one day.</desc>
+<defs>
+<g id="brick-1">
+<polygon points="31.62,14.40 0.00,27.79 0.00,35.79 31.62,22.40" fill="#d5dde6" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,27.79 -31.62,14.40 -31.62,22.40 0.00,35.79" fill="#bec9d5" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,1.01 31.62,14.40 0.00,27.79 -31.62,14.40" fill="#edf1f5" stroke="#9dabbc" stroke-width=".65"/>
+<polyline points="0.00,1.01 31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,1.01 -31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polygon points="28.56,2.60 0.00,14.70 0.00,26.50 28.56,14.40" fill="#21a257" stroke="#126632" stroke-width=".65"/>
+<polygon points="0.00,14.70 -28.56,2.60 -28.56,14.40 0.00,26.50" fill="#168344" stroke="#126632" stroke-width=".65"/>
+<polygon points="0.00,-9.50 28.56,2.60 0.00,14.70 -28.56,2.60" fill="#39be68" stroke="#126632" stroke-width=".65"/>
+<polyline points="0.00,-9.50 28.56,2.60" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,-9.50 -28.56,2.60" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<ellipse cx="0.90" cy="-2.75" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-3.45" rx="6.6" ry="2.8" fill="#168344"/>
+<rect x="-6.60" y="-6.55" width="13.2" height="3.1" fill="#168344"/>
+<ellipse cx="0.00" cy="-6.55" rx="6.6" ry="2.8" fill="#72df96" stroke="#126632" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-7.55" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="-13.38" cy="3.30" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="-14.28" cy="2.60" rx="6.6" ry="2.8" fill="#168344"/>
+<rect x="-20.88" y="-0.50" width="13.2" height="3.1" fill="#168344"/>
+<ellipse cx="-14.28" cy="-0.50" rx="6.6" ry="2.8" fill="#72df96" stroke="#126632" stroke-width=".55"/>
+<ellipse cx="-15.48" cy="-1.50" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="15.18" cy="3.30" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="14.28" cy="2.60" rx="6.6" ry="2.8" fill="#168344"/>
+<rect x="7.68" y="-0.50" width="13.2" height="3.1" fill="#168344"/>
+<ellipse cx="14.28" cy="-0.50" rx="6.6" ry="2.8" fill="#72df96" stroke="#126632" stroke-width=".55"/>
+<ellipse cx="13.08" cy="-1.50" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="0.90" cy="9.35" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="8.65" rx="6.6" ry="2.8" fill="#168344"/>
+<rect x="-6.60" y="5.55" width="13.2" height="3.1" fill="#168344"/>
+<ellipse cx="0.00" cy="5.55" rx="6.6" ry="2.8" fill="#72df96" stroke="#126632" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="4.55" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+</g>
+<g id="brick-2">
+<polygon points="31.62,14.40 0.00,27.79 0.00,35.79 31.62,22.40" fill="#d5dde6" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,27.79 -31.62,14.40 -31.62,22.40 0.00,35.79" fill="#bec9d5" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,1.01 31.62,14.40 0.00,27.79 -31.62,14.40" fill="#edf1f5" stroke="#9dabbc" stroke-width=".65"/>
+<polyline points="0.00,1.01 31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,1.01 -31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polygon points="28.56,-9.20 0.00,2.90 0.00,26.50 28.56,14.40" fill="#3474da" stroke="#234d9a" stroke-width=".65"/>
+<polygon points="0.00,2.90 -28.56,-9.20 -28.56,14.40 0.00,26.50" fill="#2656b7" stroke="#234d9a" stroke-width=".65"/>
+<polygon points="0.00,-21.30 28.56,-9.20 0.00,2.90 -28.56,-9.20" fill="#4b8cf7" stroke="#234d9a" stroke-width=".65"/>
+<polyline points="0.00,-21.30 28.56,-9.20" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,-21.30 -28.56,-9.20" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="28.56,2.60 0.00,14.70" fill="none" stroke="#234d9a" stroke-width=".7"/>
+<polyline points="0.00,14.70 -28.56,2.60" fill="none" stroke="#234d9a" stroke-width=".7"/>
+<ellipse cx="0.90" cy="-14.55" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-15.25" rx="6.6" ry="2.8" fill="#2656b7"/>
+<rect x="-6.60" y="-18.35" width="13.2" height="3.1" fill="#2656b7"/>
+<ellipse cx="0.00" cy="-18.35" rx="6.6" ry="2.8" fill="#88b6ff" stroke="#234d9a" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-19.35" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="-13.38" cy="-8.50" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="-14.28" cy="-9.20" rx="6.6" ry="2.8" fill="#2656b7"/>
+<rect x="-20.88" y="-12.30" width="13.2" height="3.1" fill="#2656b7"/>
+<ellipse cx="-14.28" cy="-12.30" rx="6.6" ry="2.8" fill="#88b6ff" stroke="#234d9a" stroke-width=".55"/>
+<ellipse cx="-15.48" cy="-13.30" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="15.18" cy="-8.50" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="14.28" cy="-9.20" rx="6.6" ry="2.8" fill="#2656b7"/>
+<rect x="7.68" y="-12.30" width="13.2" height="3.1" fill="#2656b7"/>
+<ellipse cx="14.28" cy="-12.30" rx="6.6" ry="2.8" fill="#88b6ff" stroke="#234d9a" stroke-width=".55"/>
+<ellipse cx="13.08" cy="-13.30" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="0.90" cy="-2.45" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-3.15" rx="6.6" ry="2.8" fill="#2656b7"/>
+<rect x="-6.60" y="-6.25" width="13.2" height="3.1" fill="#2656b7"/>
+<ellipse cx="0.00" cy="-6.25" rx="6.6" ry="2.8" fill="#88b6ff" stroke="#234d9a" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-7.25" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+</g>
+<g id="brick-3">
+<polygon points="31.62,14.40 0.00,27.79 0.00,35.79 31.62,22.40" fill="#d5dde6" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,27.79 -31.62,14.40 -31.62,22.40 0.00,35.79" fill="#bec9d5" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,1.01 31.62,14.40 0.00,27.79 -31.62,14.40" fill="#edf1f5" stroke="#9dabbc" stroke-width=".65"/>
+<polyline points="0.00,1.01 31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,1.01 -31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polygon points="28.56,-21.00 0.00,-8.90 0.00,26.50 28.56,14.40" fill="#e9b328" stroke="#956811" stroke-width=".65"/>
+<polygon points="0.00,-8.90 -28.56,-21.00 -28.56,14.40 0.00,26.50" fill="#cd8e14" stroke="#956811" stroke-width=".65"/>
+<polygon points="0.00,-33.10 28.56,-21.00 0.00,-8.90 -28.56,-21.00" fill="#ffd344" stroke="#956811" stroke-width=".65"/>
+<polyline points="0.00,-33.10 28.56,-21.00" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,-33.10 -28.56,-21.00" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="28.56,2.60 0.00,14.70" fill="none" stroke="#956811" stroke-width=".7"/>
+<polyline points="0.00,14.70 -28.56,2.60" fill="none" stroke="#956811" stroke-width=".7"/>
+<polyline points="28.56,-9.20 0.00,2.90" fill="none" stroke="#956811" stroke-width=".7"/>
+<polyline points="0.00,2.90 -28.56,-9.20" fill="none" stroke="#956811" stroke-width=".7"/>
+<ellipse cx="0.90" cy="-26.35" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-27.05" rx="6.6" ry="2.8" fill="#cd8e14"/>
+<rect x="-6.60" y="-30.15" width="13.2" height="3.1" fill="#cd8e14"/>
+<ellipse cx="0.00" cy="-30.15" rx="6.6" ry="2.8" fill="#ffeb82" stroke="#956811" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-31.15" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="-13.38" cy="-20.30" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="-14.28" cy="-21.00" rx="6.6" ry="2.8" fill="#cd8e14"/>
+<rect x="-20.88" y="-24.10" width="13.2" height="3.1" fill="#cd8e14"/>
+<ellipse cx="-14.28" cy="-24.10" rx="6.6" ry="2.8" fill="#ffeb82" stroke="#956811" stroke-width=".55"/>
+<ellipse cx="-15.48" cy="-25.10" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="15.18" cy="-20.30" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="14.28" cy="-21.00" rx="6.6" ry="2.8" fill="#cd8e14"/>
+<rect x="7.68" y="-24.10" width="13.2" height="3.1" fill="#cd8e14"/>
+<ellipse cx="14.28" cy="-24.10" rx="6.6" ry="2.8" fill="#ffeb82" stroke="#956811" stroke-width=".55"/>
+<ellipse cx="13.08" cy="-25.10" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="0.90" cy="-14.25" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-14.95" rx="6.6" ry="2.8" fill="#cd8e14"/>
+<rect x="-6.60" y="-18.05" width="13.2" height="3.1" fill="#cd8e14"/>
+<ellipse cx="0.00" cy="-18.05" rx="6.6" ry="2.8" fill="#ffeb82" stroke="#956811" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-19.05" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+</g>
+<g id="brick-4">
+<polygon points="31.62,14.40 0.00,27.79 0.00,35.79 31.62,22.40" fill="#d5dde6" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,27.79 -31.62,14.40 -31.62,22.40 0.00,35.79" fill="#bec9d5" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,1.01 31.62,14.40 0.00,27.79 -31.62,14.40" fill="#edf1f5" stroke="#9dabbc" stroke-width=".65"/>
+<polyline points="0.00,1.01 31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,1.01 -31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polygon points="28.56,-32.80 0.00,-20.70 0.00,26.50 28.56,14.40" fill="#d4464e" stroke="#942934" stroke-width=".65"/>
+<polygon points="0.00,-20.70 -28.56,-32.80 -28.56,14.40 0.00,26.50" fill="#ac303d" stroke="#942934" stroke-width=".65"/>
+<polygon points="0.00,-44.90 28.56,-32.80 0.00,-20.70 -28.56,-32.80" fill="#fa6467" stroke="#942934" stroke-width=".65"/>
+<polyline points="0.00,-44.90 28.56,-32.80" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,-44.90 -28.56,-32.80" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="28.56,2.60 0.00,14.70" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,14.70 -28.56,2.60" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-9.20 0.00,2.90" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,2.90 -28.56,-9.20" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-21.00 0.00,-8.90" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-8.90 -28.56,-21.00" fill="none" stroke="#942934" stroke-width=".7"/>
+<ellipse cx="0.90" cy="-38.15" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-38.85" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-6.60" y="-41.95" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="0.00" cy="-41.95" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-42.95" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="-13.38" cy="-32.10" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="-14.28" cy="-32.80" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-20.88" y="-35.90" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="-14.28" cy="-35.90" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-15.48" cy="-36.90" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="15.18" cy="-32.10" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="14.28" cy="-32.80" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="7.68" y="-35.90" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="14.28" cy="-35.90" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="13.08" cy="-36.90" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="0.90" cy="-26.05" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-26.75" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-6.60" y="-29.85" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="0.00" cy="-29.85" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-30.85" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+</g>
+<g id="brick-5">
+<polygon points="31.62,14.40 0.00,27.79 0.00,35.79 31.62,22.40" fill="#d5dde6" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,27.79 -31.62,14.40 -31.62,22.40 0.00,35.79" fill="#bec9d5" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,1.01 31.62,14.40 0.00,27.79 -31.62,14.40" fill="#edf1f5" stroke="#9dabbc" stroke-width=".65"/>
+<polyline points="0.00,1.01 31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,1.01 -31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polygon points="28.56,-44.60 0.00,-32.50 0.00,26.50 28.56,14.40" fill="#d4464e" stroke="#942934" stroke-width=".65"/>
+<polygon points="0.00,-32.50 -28.56,-44.60 -28.56,14.40 0.00,26.50" fill="#ac303d" stroke="#942934" stroke-width=".65"/>
+<polygon points="0.00,-56.70 28.56,-44.60 0.00,-32.50 -28.56,-44.60" fill="#fa6467" stroke="#942934" stroke-width=".65"/>
+<polyline points="0.00,-56.70 28.56,-44.60" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,-56.70 -28.56,-44.60" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="28.56,2.60 0.00,14.70" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,14.70 -28.56,2.60" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-9.20 0.00,2.90" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,2.90 -28.56,-9.20" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-21.00 0.00,-8.90" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-8.90 -28.56,-21.00" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-32.80 0.00,-20.70" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-20.70 -28.56,-32.80" fill="none" stroke="#942934" stroke-width=".7"/>
+<ellipse cx="0.90" cy="-49.95" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-50.65" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-6.60" y="-53.75" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="0.00" cy="-53.75" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-54.75" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="-13.38" cy="-43.90" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="-14.28" cy="-44.60" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-20.88" y="-47.70" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="-14.28" cy="-47.70" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-15.48" cy="-48.70" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="15.18" cy="-43.90" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="14.28" cy="-44.60" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="7.68" y="-47.70" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="14.28" cy="-47.70" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="13.08" cy="-48.70" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="0.90" cy="-37.85" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-38.55" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-6.60" y="-41.65" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="0.00" cy="-41.65" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-42.65" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+</g>
+<g id="brick-6">
+<polygon points="31.62,14.40 0.00,27.79 0.00,35.79 31.62,22.40" fill="#d5dde6" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,27.79 -31.62,14.40 -31.62,22.40 0.00,35.79" fill="#bec9d5" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,1.01 31.62,14.40 0.00,27.79 -31.62,14.40" fill="#edf1f5" stroke="#9dabbc" stroke-width=".65"/>
+<polyline points="0.00,1.01 31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,1.01 -31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polygon points="28.56,-56.40 0.00,-44.30 0.00,26.50 28.56,14.40" fill="#d4464e" stroke="#942934" stroke-width=".65"/>
+<polygon points="0.00,-44.30 -28.56,-56.40 -28.56,14.40 0.00,26.50" fill="#ac303d" stroke="#942934" stroke-width=".65"/>
+<polygon points="0.00,-68.50 28.56,-56.40 0.00,-44.30 -28.56,-56.40" fill="#fa6467" stroke="#942934" stroke-width=".65"/>
+<polyline points="0.00,-68.50 28.56,-56.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,-68.50 -28.56,-56.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="28.56,2.60 0.00,14.70" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,14.70 -28.56,2.60" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-9.20 0.00,2.90" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,2.90 -28.56,-9.20" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-21.00 0.00,-8.90" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-8.90 -28.56,-21.00" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-32.80 0.00,-20.70" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-20.70 -28.56,-32.80" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-44.60 0.00,-32.50" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-32.50 -28.56,-44.60" fill="none" stroke="#942934" stroke-width=".7"/>
+<ellipse cx="0.90" cy="-61.75" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-62.45" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-6.60" y="-65.55" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="0.00" cy="-65.55" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-66.55" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="-13.38" cy="-55.70" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="-14.28" cy="-56.40" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-20.88" y="-59.50" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="-14.28" cy="-59.50" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-15.48" cy="-60.50" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="15.18" cy="-55.70" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="14.28" cy="-56.40" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="7.68" y="-59.50" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="14.28" cy="-59.50" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="13.08" cy="-60.50" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="0.90" cy="-49.65" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-50.35" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-6.60" y="-53.45" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="0.00" cy="-53.45" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-54.45" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+</g>
+<g id="brick-7">
+<polygon points="31.62,14.40 0.00,27.79 0.00,35.79 31.62,22.40" fill="#d5dde6" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,27.79 -31.62,14.40 -31.62,22.40 0.00,35.79" fill="#bec9d5" stroke="#9dabbc" stroke-width=".65"/>
+<polygon points="0.00,1.01 31.62,14.40 0.00,27.79 -31.62,14.40" fill="#edf1f5" stroke="#9dabbc" stroke-width=".65"/>
+<polyline points="0.00,1.01 31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,1.01 -31.62,14.40" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polygon points="28.56,-68.20 0.00,-56.10 0.00,26.50 28.56,14.40" fill="#d4464e" stroke="#942934" stroke-width=".65"/>
+<polygon points="0.00,-56.10 -28.56,-68.20 -28.56,14.40 0.00,26.50" fill="#ac303d" stroke="#942934" stroke-width=".65"/>
+<polygon points="0.00,-80.30 28.56,-68.20 0.00,-56.10 -28.56,-68.20" fill="#fa6467" stroke="#942934" stroke-width=".65"/>
+<polyline points="0.00,-80.30 28.56,-68.20" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="0.00,-80.30 -28.56,-68.20" fill="none" stroke="#ffffff65" stroke-width=".7"/>
+<polyline points="28.56,2.60 0.00,14.70" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,14.70 -28.56,2.60" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-9.20 0.00,2.90" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,2.90 -28.56,-9.20" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-21.00 0.00,-8.90" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-8.90 -28.56,-21.00" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-32.80 0.00,-20.70" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-20.70 -28.56,-32.80" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-44.60 0.00,-32.50" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-32.50 -28.56,-44.60" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="28.56,-56.40 0.00,-44.30" fill="none" stroke="#942934" stroke-width=".7"/>
+<polyline points="0.00,-44.30 -28.56,-56.40" fill="none" stroke="#942934" stroke-width=".7"/>
+<ellipse cx="0.90" cy="-73.55" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-74.25" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-6.60" y="-77.35" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="0.00" cy="-77.35" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-78.35" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="-13.38" cy="-67.50" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="-14.28" cy="-68.20" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-20.88" y="-71.30" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="-14.28" cy="-71.30" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-15.48" cy="-72.30" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="15.18" cy="-67.50" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="14.28" cy="-68.20" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="7.68" y="-71.30" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="14.28" cy="-71.30" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="13.08" cy="-72.30" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+<ellipse cx="0.90" cy="-61.45" rx="7.3" ry="3.2" fill="#19293f" opacity=".18"/>
+<ellipse cx="0.00" cy="-62.15" rx="6.6" ry="2.8" fill="#ac303d"/>
+<rect x="-6.60" y="-65.25" width="13.2" height="3.1" fill="#ac303d"/>
+<ellipse cx="0.00" cy="-65.25" rx="6.6" ry="2.8" fill="#ff9699" stroke="#942934" stroke-width=".55"/>
+<ellipse cx="-1.20" cy="-66.25" rx="3.96" ry=".39" fill="white" opacity=".4"/>
+</g>
+</defs>
+<g font-family="system-ui, sans-serif">
+<text x="54.00" y="61.00" fill="#1f2328" font-size="34" font-weight="720" text-anchor="start">Contribution bridge</text>
+<text x="54.00" y="88.00" fill="#59636e" font-size="17" font-weight="500" text-anchor="start">@vxxqv</text>
+<text x="1386.00" y="63.00" fill="#59636e" font-size="19" font-weight="500" text-anchor="end">Jun 14, 2026 – Nov 29, 2026</text>
+<polyline points="54.00,104.00 1386.00,104.00" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+<g transform="translate(421.31 152.46) scale(0.97610)" stroke-linejoin="round">
+<use href="#brick-3" x="0.00" y="0.00"><title>2026-06-14 · 28 contributions</title></use>
+<use href="#brick-2" x="-34.00" y="14.40"><title>2026-06-15 · 16 contributions</title></use>
+<use href="#brick-1" x="34.00" y="14.40"><title>2026-06-21 · 14 contributions</title></use>
+<use href="#brick-2" x="-68.00" y="28.80"><title>2026-06-16 · 21 contributions</title></use>
+<use href="#brick-2" x="0.00" y="28.80"><title>2026-06-22 · 18 contributions</title></use>
+<use href="#brick-2" x="68.00" y="28.80"><title>2026-06-28 · 19 contributions</title></use>
+<use href="#brick-1" x="-102.00" y="43.20"><title>2026-06-17 · 15 contributions</title></use>
+<use href="#brick-4" x="-34.00" y="43.20"><title>2026-06-23 · 40 contributions</title></use>
+<use href="#brick-2" x="34.00" y="43.20"><title>2026-06-29 · 16 contributions</title></use>
+<use href="#brick-1" x="102.00" y="43.20"><title>2026-07-05 · 15 contributions</title></use>
+<use href="#brick-5" x="-136.00" y="57.60"><title>2026-06-18 · 73 contributions</title></use>
+<use href="#brick-2" x="-68.00" y="57.60"><title>2026-06-24 · 16 contributions</title></use>
+<use href="#brick-1" x="0.00" y="57.60"><title>2026-06-30 · 15 contributions</title></use>
+<use href="#brick-1" x="68.00" y="57.60"><title>2026-07-06 · 15 contributions</title></use>
+<use href="#brick-2" x="136.00" y="57.60"><title>2026-07-12 · 20 contributions</title></use>
+<use href="#brick-4" x="-170.00" y="72.00"><title>2026-06-19 · 54 contributions</title></use>
+<use href="#brick-1" x="-102.00" y="72.00"><title>2026-06-25 · 15 contributions</title></use>
+<use href="#brick-1" x="-34.00" y="72.00"><title>2026-07-01 · 14 contributions</title></use>
+<use href="#brick-1" x="34.00" y="72.00"><title>2026-07-07 · 15 contributions</title></use>
+<use href="#brick-2" x="102.00" y="72.00"><title>2026-07-13 · 18 contributions</title></use>
+<use href="#brick-2" x="170.00" y="72.00"><title>2026-07-19 · 21 contributions</title></use>
+<use href="#brick-1" x="-204.00" y="86.40"><title>2026-06-20 · 14 contributions</title></use>
+<use href="#brick-1" x="-136.00" y="86.40"><title>2026-06-26 · 15 contributions</title></use>
+<use href="#brick-1" x="-68.00" y="86.40"><title>2026-07-02 · 14 contributions</title></use>
+<use href="#brick-1" x="0.00" y="86.40"><title>2026-07-08 · 15 contributions</title></use>
+<use href="#brick-3" x="68.00" y="86.40"><title>2026-07-14 · 34 contributions</title></use>
+<use href="#brick-3" x="136.00" y="86.40"><title>2026-07-20 · 28 contributions</title></use>
+<use href="#brick-2" x="204.00" y="86.40"><title>2026-07-26 · 21 contributions</title></use>
+<use href="#brick-1" x="-170.00" y="100.80"><title>2026-06-27 · 14 contributions</title></use>
+<use href="#brick-2" x="-102.00" y="100.80"><title>2026-07-03 · 17 contributions</title></use>
+<use href="#brick-1" x="-34.00" y="100.80"><title>2026-07-09 · 14 contributions</title></use>
+<use href="#brick-4" x="34.00" y="100.80"><title>2026-07-15 · 42 contributions</title></use>
+<use href="#brick-3" x="102.00" y="100.80"><title>2026-07-21 · 29 contributions</title></use>
+<use href="#brick-2" x="170.00" y="100.80"><title>2026-07-27 · 20 contributions</title></use>
+<use href="#brick-3" x="238.00" y="100.80"><title>2026-08-02 · 26 contributions</title></use>
+<use href="#brick-3" x="-136.00" y="115.20"><title>2026-07-04 · 27 contributions</title></use>
+<use href="#brick-1" x="-68.00" y="115.20"><title>2026-07-10 · 14 contributions</title></use>
+<use href="#brick-4" x="0.00" y="115.20"><title>2026-07-16 · 39 contributions</title></use>
+<use href="#brick-3" x="68.00" y="115.20"><title>2026-07-22 · 27 contributions</title></use>
+<use href="#brick-3" x="136.00" y="115.20"><title>2026-07-28 · 24 contributions</title></use>
+<use href="#brick-1" x="204.00" y="115.20"><title>2026-08-03 · 14 contributions</title></use>
+<use href="#brick-2" x="272.00" y="115.20"><title>2026-08-09 · 18 contributions</title></use>
+<use href="#brick-2" x="-102.00" y="129.60"><title>2026-07-11 · 17 contributions</title></use>
+<use href="#brick-3" x="-34.00" y="129.60"><title>2026-07-17 · 29 contributions</title></use>
+<use href="#brick-2" x="34.00" y="129.60"><title>2026-07-23 · 20 contributions</title></use>
+<use href="#brick-2" x="102.00" y="129.60"><title>2026-07-29 · 20 contributions</title></use>
+<use href="#brick-3" x="170.00" y="129.60"><title>2026-08-04 · 27 contributions</title></use>
+<use href="#brick-3" x="238.00" y="129.60"><title>2026-08-10 · 31 contributions</title></use>
+<use href="#brick-2" x="306.00" y="129.60"><title>2026-08-16 · 16 contributions</title></use>
+<use href="#brick-3" x="-68.00" y="144.00"><title>2026-07-18 · 26 contributions</title></use>
+<use href="#brick-3" x="0.00" y="144.00"><title>2026-07-24 · 26 contributions</title></use>
+<use href="#brick-3" x="68.00" y="144.00"><title>2026-07-30 · 27 contributions</title></use>
+<use href="#brick-4" x="136.00" y="144.00"><title>2026-08-05 · 44 contributions</title></use>
+<use href="#brick-3" x="204.00" y="144.00"><title>2026-08-11 · 23 contributions</title></use>
+<use href="#brick-1" x="272.00" y="144.00"><title>2026-08-17 · 15 contributions</title></use>
+<use href="#brick-3" x="340.00" y="144.00"><title>2026-08-23 · 27 contributions</title></use>
+<use href="#brick-2" x="-34.00" y="158.40"><title>2026-07-25 · 20 contributions</title></use>
+<use href="#brick-2" x="34.00" y="158.40"><title>2026-07-31 · 20 contributions</title></use>
+<use href="#brick-3" x="102.00" y="158.40"><title>2026-08-06 · 28 contributions</title></use>
+<use href="#brick-2" x="170.00" y="158.40"><title>2026-08-12 · 22 contributions</title></use>
+<use href="#brick-1" x="238.00" y="158.40"><title>2026-08-18 · 14 contributions</title></use>
+<use href="#brick-1" x="306.00" y="158.40"><title>2026-08-24 · 15 contributions</title></use>
+<use href="#brick-1" x="374.00" y="158.40"><title>2026-08-30 · 15 contributions</title></use>
+<use href="#brick-2" x="0.00" y="172.80"><title>2026-08-01 · 22 contributions</title></use>
+<use href="#brick-2" x="68.00" y="172.80"><title>2026-08-07 · 20 contributions</title></use>
+<use href="#brick-1" x="136.00" y="172.80"><title>2026-08-13 · 15 contributions</title></use>
+<use href="#brick-2" x="204.00" y="172.80"><title>2026-08-19 · 16 contributions</title></use>
+<use href="#brick-2" x="272.00" y="172.80"><title>2026-08-25 · 21 contributions</title></use>
+<use href="#brick-2" x="340.00" y="172.80"><title>2026-08-31 · 16 contributions</title></use>
+<use href="#brick-4" x="408.00" y="172.80"><title>2026-09-06 · 38 contributions</title></use>
+<use href="#brick-2" x="34.00" y="187.20"><title>2026-08-08 · 20 contributions</title></use>
+<use href="#brick-2" x="102.00" y="187.20"><title>2026-08-14 · 19 contributions</title></use>
+<use href="#brick-1" x="170.00" y="187.20"><title>2026-08-20 · 14 contributions</title></use>
+<use href="#brick-1" x="238.00" y="187.20"><title>2026-08-26 · 15 contributions</title></use>
+<use href="#brick-1" x="306.00" y="187.20"><title>2026-09-01 · 15 contributions</title></use>
+<use href="#brick-3" x="374.00" y="187.20"><title>2026-09-07 · 34 contributions</title></use>
+<use href="#brick-3" x="442.00" y="187.20"><title>2026-09-13 · 26 contributions</title></use>
+<use href="#brick-2" x="68.00" y="201.60"><title>2026-08-15 · 16 contributions</title></use>
+<use href="#brick-2" x="136.00" y="201.60"><title>2026-08-21 · 16 contributions</title></use>
+<use href="#brick-1" x="204.00" y="201.60"><title>2026-08-27 · 14 contributions</title></use>
+<use href="#brick-3" x="272.00" y="201.60"><title>2026-09-02 · 28 contributions</title></use>
+<use href="#brick-5" x="340.00" y="201.60"><title>2026-09-08 · 123 contributions</title></use>
+<use href="#brick-3" x="408.00" y="201.60"><title>2026-09-14 · 23 contributions</title></use>
+<use href="#brick-4" x="476.00" y="201.60"><title>2026-09-20 · 38 contributions</title></use>
+<use href="#brick-1" x="102.00" y="216.00"><title>2026-08-22 · 15 contributions</title></use>
+<use href="#brick-1" x="170.00" y="216.00"><title>2026-08-28 · 15 contributions</title></use>
+<use href="#brick-3" x="238.00" y="216.00"><title>2026-09-03 · 25 contributions</title></use>
+<use href="#brick-5" x="306.00" y="216.00"><title>2026-09-09 · 113 contributions</title></use>
+<use href="#brick-2" x="374.00" y="216.00"><title>2026-09-15 · 16 contributions</title></use>
+<use href="#brick-4" x="442.00" y="216.00"><title>2026-09-21 · 36 contributions</title></use>
+<use href="#brick-4" x="510.00" y="216.00"><title>2026-09-27 · 41 contributions</title></use>
+<use href="#brick-2" x="136.00" y="230.40"><title>2026-08-29 · 18 contributions</title></use>
+<use href="#brick-1" x="204.00" y="230.40"><title>2026-09-04 · 14 contributions</title></use>
+<use href="#brick-2" x="272.00" y="230.40"><title>2026-09-10 · 21 contributions</title></use>
+<use href="#brick-1" x="340.00" y="230.40"><title>2026-09-16 · 15 contributions</title></use>
+<use href="#brick-1" x="408.00" y="230.40"><title>2026-09-22 · 15 contributions</title></use>
+<use href="#brick-2" x="476.00" y="230.40"><title>2026-09-28 · 18 contributions</title></use>
+<use href="#brick-4" x="544.00" y="230.40"><title>2026-10-04 · 35 contributions</title></use>
+<use href="#brick-2" x="170.00" y="244.80"><title>2026-09-05 · 19 contributions</title></use>
+<use href="#brick-2" x="238.00" y="244.80"><title>2026-09-11 · 19 contributions</title></use>
+<use href="#brick-2" x="306.00" y="244.80"><title>2026-09-17 · 20 contributions</title></use>
+<use href="#brick-1" x="374.00" y="244.80"><title>2026-09-23 · 15 contributions</title></use>
+<use href="#brick-1" x="442.00" y="244.80"><title>2026-09-29 · 14 contributions</title></use>
+<use href="#brick-1" x="510.00" y="244.80"><title>2026-10-05 · 15 contributions</title></use>
+<use href="#brick-1" x="578.00" y="244.80"><title>2026-10-11 · 14 contributions</title></use>
+<use href="#brick-3" x="204.00" y="259.20"><title>2026-09-12 · 23 contributions</title></use>
+<use href="#brick-2" x="272.00" y="259.20"><title>2026-09-18 · 17 contributions</title></use>
+<use href="#brick-2" x="340.00" y="259.20"><title>2026-09-24 · 16 contributions</title></use>
+<use href="#brick-1" x="408.00" y="259.20"><title>2026-09-30 · 14 contributions</title></use>
+<use href="#brick-2" x="476.00" y="259.20"><title>2026-10-06 · 17 contributions</title></use>
+<use href="#brick-1" x="544.00" y="259.20"><title>2026-10-12 · 14 contributions</title></use>
+<use href="#brick-3" x="612.00" y="259.20"><title>2026-10-18 · 26 contributions</title></use>
+<use href="#brick-1" x="238.00" y="273.60"><title>2026-09-19 · 15 contributions</title></use>
+<use href="#brick-1" x="306.00" y="273.60"><title>2026-09-25 · 15 contributions</title></use>
+<use href="#brick-1" x="374.00" y="273.60"><title>2026-10-01 · 15 contributions</title></use>
+<use href="#brick-1" x="442.00" y="273.60"><title>2026-10-07 · 15 contributions</title></use>
+<use href="#brick-1" x="510.00" y="273.60"><title>2026-10-13 · 15 contributions</title></use>
+<use href="#brick-2" x="578.00" y="273.60"><title>2026-10-19 · 20 contributions</title></use>
+<use href="#brick-4" x="646.00" y="273.60"><title>2026-10-25 · 35 contributions</title></use>
+<use href="#brick-3" x="272.00" y="288.00"><title>2026-09-26 · 24 contributions</title></use>
+<use href="#brick-2" x="340.00" y="288.00"><title>2026-10-02 · 16 contributions</title></use>
+<use href="#brick-1" x="408.00" y="288.00"><title>2026-10-08 · 15 contributions</title></use>
+<use href="#brick-1" x="476.00" y="288.00"><title>2026-10-14 · 14 contributions</title></use>
+<use href="#brick-3" x="544.00" y="288.00"><title>2026-10-20 · 24 contributions</title></use>
+<use href="#brick-2" x="612.00" y="288.00"><title>2026-10-26 · 21 contributions</title></use>
+<use href="#brick-3" x="680.00" y="288.00"><title>2026-11-01 · 31 contributions</title></use>
+<use href="#brick-1" x="306.00" y="302.40"><title>2026-10-03 · 14 contributions</title></use>
+<use href="#brick-1" x="374.00" y="302.40"><title>2026-10-09 · 15 contributions</title></use>
+<use href="#brick-1" x="442.00" y="302.40"><title>2026-10-15 · 14 contributions</title></use>
+<use href="#brick-3" x="510.00" y="302.40"><title>2026-10-21 · 23 contributions</title></use>
+<use href="#brick-3" x="578.00" y="302.40"><title>2026-10-27 · 27 contributions</title></use>
+<use href="#brick-3" x="646.00" y="302.40"><title>2026-11-02 · 28 contributions</title></use>
+<use href="#brick-3" x="714.00" y="302.40"><title>2026-11-08 · 33 contributions</title></use>
+<use href="#brick-3" x="340.00" y="316.80"><title>2026-10-10 · 29 contributions</title></use>
+<use href="#brick-1" x="408.00" y="316.80"><title>2026-10-16 · 14 contributions</title></use>
+<use href="#brick-3" x="476.00" y="316.80"><title>2026-10-22 · 26 contributions</title></use>
+<use href="#brick-4" x="544.00" y="316.80"><title>2026-10-28 · 45 contributions</title></use>
+<use href="#brick-3" x="612.00" y="316.80"><title>2026-11-03 · 30 contributions</title></use>
+<use href="#brick-2" x="680.00" y="316.80"><title>2026-11-09 · 20 contributions</title></use>
+<use href="#brick-3" x="748.00" y="316.80"><title>2026-11-15 · 23 contributions</title></use>
+<use href="#brick-2" x="374.00" y="331.20"><title>2026-10-17 · 17 contributions</title></use>
+<use href="#brick-3" x="442.00" y="331.20"><title>2026-10-23 · 25 contributions</title></use>
+<use href="#brick-3" x="510.00" y="331.20"><title>2026-10-29 · 29 contributions</title></use>
+<use href="#brick-3" x="578.00" y="331.20"><title>2026-11-04 · 28 contributions</title></use>
+<use href="#brick-3" x="646.00" y="331.20"><title>2026-11-10 · 27 contributions</title></use>
+<use href="#brick-2" x="714.00" y="331.20"><title>2026-11-16 · 21 contributions</title></use>
+<use href="#brick-3" x="782.00" y="331.20"><title>2026-11-22 · 24 contributions</title></use>
+<use href="#brick-4" x="408.00" y="345.60"><title>2026-10-24 · 54 contributions</title></use>
+<use href="#brick-3" x="476.00" y="345.60"><title>2026-10-30 · 31 contributions</title></use>
+<use href="#brick-3" x="544.00" y="345.60"><title>2026-11-05 · 27 contributions</title></use>
+<use href="#brick-3" x="612.00" y="345.60"><title>2026-11-11 · 29 contributions</title></use>
+<use href="#brick-3" x="680.00" y="345.60"><title>2026-11-17 · 27 contributions</title></use>
+<use href="#brick-2" x="748.00" y="345.60"><title>2026-11-23 · 20 contributions</title></use>
+<use href="#brick-6" x="816.00" y="345.60"><title>2026-11-29 · 171 contributions</title></use>
+<use href="#brick-2" x="442.00" y="360.00"><title>2026-10-31 · 19 contributions</title></use>
+<use href="#brick-3" x="510.00" y="360.00"><title>2026-11-06 · 28 contributions</title></use>
+<use href="#brick-2" x="578.00" y="360.00"><title>2026-11-12 · 19 contributions</title></use>
+<use href="#brick-3" x="646.00" y="360.00"><title>2026-11-18 · 26 contributions</title></use>
+<use href="#brick-1" x="714.00" y="360.00"><title>2026-11-24 · 14 contributions</title></use>
+<use href="#brick-4" x="476.00" y="374.40"><title>2026-11-07 · 38 contributions</title></use>
+<use href="#brick-2" x="544.00" y="374.40"><title>2026-11-13 · 21 contributions</title></use>
+<use href="#brick-3" x="612.00" y="374.40"><title>2026-11-19 · 33 contributions</title></use>
+<use href="#brick-2" x="680.00" y="374.40"><title>2026-11-25 · 21 contributions</title></use>
+<use href="#brick-4" x="510.00" y="388.80"><title>2026-11-14 · 49 contributions</title></use>
+<use href="#brick-3" x="578.00" y="388.80"><title>2026-11-20 · 24 contributions</title></use>
+<use href="#brick-2" x="646.00" y="388.80"><title>2026-11-26 · 20 contributions</title></use>
+<use href="#brick-3" x="544.00" y="403.20"><title>2026-11-21 · 25 contributions</title></use>
+<use href="#brick-6" x="612.00" y="403.20"><title>2026-11-27 · 152 contributions</title></use>
+<use href="#brick-7" x="578.00" y="417.60"><title>2026-11-28 · 564 contributions</title></use>
+</g>
+<text x="175.06" y="286.06" fill="#59636e" font-size="17" font-weight="600" text-anchor="middle">Jun</text>
+<text x="241.44" y="314.17" fill="#59636e" font-size="17" font-weight="600" text-anchor="middle">Jul</text>
+<text x="374.19" y="370.39" fill="#59636e" font-size="17" font-weight="600" text-anchor="middle">Aug</text>
+<text x="540.12" y="440.67" fill="#59636e" font-size="17" font-weight="600" text-anchor="middle">Sep</text>
+<text x="672.87" y="496.89" fill="#59636e" font-size="17" font-weight="600" text-anchor="middle">Oct</text>
+<text x="838.81" y="567.17" fill="#59636e" font-size="17" font-weight="600" text-anchor="middle">Nov</text>
+<text x="54.00" y="647.00" fill="#59636e" font-size="15" font-weight="680" text-anchor="start">CONTRIBUTIONS PER DAY</text>
+<rect x="54" y="659" width="14" height="14" rx="3" fill="#edf1f5" stroke="#9dabbc" stroke-width=".7"/>
+<text x="75.00" y="671.00" fill="#1f2328" font-size="17" font-weight="500" text-anchor="start">0</text>
+<rect x="137" y="659" width="14" height="14" rx="3" fill="#39be68" stroke="#126632" stroke-width=".7"/>
+<text x="158.00" y="671.00" fill="#1f2328" font-size="17" font-weight="500" text-anchor="start">1–15</text>
+<rect x="220" y="659" width="14" height="14" rx="3" fill="#4b8cf7" stroke="#234d9a" stroke-width=".7"/>
+<text x="241.00" y="671.00" fill="#1f2328" font-size="17" font-weight="500" text-anchor="start">16–22</text>
+<rect x="303" y="659" width="14" height="14" rx="3" fill="#ffd344" stroke="#956811" stroke-width=".7"/>
+<text x="324.00" y="671.00" fill="#1f2328" font-size="17" font-weight="500" text-anchor="start">23–34</text>
+<rect x="386" y="659" width="14" height="14" rx="3" fill="#fa6467" stroke="#942934" stroke-width=".7"/>
+<text x="407.00" y="671.00" fill="#1f2328" font-size="17" font-weight="500" text-anchor="start">35+</text>
+</g>
+</svg>
