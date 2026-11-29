@@ -14,6 +14,8 @@ python scripts/build_contribution_bridge.py vxxqv
 
 The generator writes `assets/contribution-bridge-light.svg` and `assets/contribution-bridge-dark.svg`. Open either file in a browser to inspect the result. The **Refresh contribution bridge** workflow is scheduled daily at 03:17 UTC and can also be run from the Actions tab. It commits the two SVG files to the default branch when the artwork changes.
 
+The **CI** workflow also runs after a successful refresh on `main`. It verifies that both checked-in themes contain the same complete date range and contribution counts. You can also run CI directly from the Actions tab.
+
 ## Install and check
 
 From the repository root, use Python 3.12. A fresh virtual environment keeps the check independent of other projects.
