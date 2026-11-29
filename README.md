@@ -113,11 +113,12 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 ## GitHub activity
 
-![Contribution animation with the rolling-year GitHub total and a snapshot of 2,552 verified public contributions over 168 active days.](assets/contribution-summary.gif)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-bridge-dark.svg">
+  <img src="assets/contribution-bridge-light.svg" alt="Three-dimensional contribution bridge with one colored brick stack per day since June 14, 2026.">
+</picture>
 
-**GitHub profile total** refreshes daily and covers the last year. GitHub can retain old counts after a history rewrite. [How GitHub counts contributions](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/troubleshooting-missing-contributions#contribution-counts-are-stale-after-rewriting-history).
-
-**Verified contributions** is the activity plotted here. The snapshot covers June 14 through November 28, 2026 (UTC) and uses commits on 23 published default branches plus public GitHub repository, issue, pull request, and review activity.
+The bridge refreshes daily from my [public GitHub contribution calendar](https://github.com/users/vxxqv/contributions).
 
 ## Get in touch
 
