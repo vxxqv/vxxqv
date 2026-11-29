@@ -32,7 +32,7 @@ I work across computational biology, mathematical biology and pure mathematics. 
 [![OpenOmicsBench Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.22551734-1682D4?style=flat-square&logo=zenodo)](https://doi.org/10.5281/zenodo.22551734)
 [![Explore the OpenOmicsBench website](https://img.shields.io/badge/explore-benchmark%20collection-254B5A?style=flat-square)](https://vxxqv.github.io/openomicsbench/)
 
-[Try the abundance demo](https://vxxqv.github.io/openomicsbench/abundance.html) · [Try a worked RNA-seq example](https://github.com/vxxqv/openomicsbench#try-one-rna-seq-study) · [Read the documentation](https://github.com/vxxqv/openomicsbench/tree/main/docs)
+[Compare two score reports](https://vxxqv.github.io/openomicsbench/demo.html) · [Try the abundance demo](https://vxxqv.github.io/openomicsbench/abundance.html) · [Try a worked RNA-seq example](https://github.com/vxxqv/openomicsbench#try-one-rna-seq-study) · [Read the documentation](https://github.com/vxxqv/openomicsbench/tree/main/docs)
 
 ## Software and games
 
