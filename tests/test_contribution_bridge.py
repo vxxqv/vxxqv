@@ -1,13 +1,15 @@
 """Check contribution counts and date coverage without network access."""
 
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
+import re
 import sys
 import unittest
 from unittest.mock import patch
 from xml.etree import ElementTree
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 from build_contribution_bridge import Calendar, account_history
 from contribution_bridge_svg import render
 
@@ -51,3 +53,23 @@ class ContributionBridgeTest(unittest.TestCase):
                 "2026-06-16 · 560 contributions": "#brick-7",
             })
         self.assertNotEqual(*(document.find(".//svg:text", NS).get("fill") for document in documents))
+
+    def test_published_themes_match_complete_calendar_and_total(self):
+        themes = []
+        for theme in ("light", "dark"):
+            document = ElementTree.parse(ROOT / "assets" / f"contribution-bridge-{theme}.svg").getroot()
+            days = {}
+            for tile in document.findall(".//svg:use", NS):
+                label = tile.find("svg:title", NS).text
+                match = re.fullmatch(r"(\d{4}-\d{2}-\d{2}) · ([\d,]+) contributions", label)
+                self.assertIsNotNone(match, label)
+                day = date.fromisoformat(match[1])
+                self.assertNotIn(day, days)
+                days[day] = int(match[2].replace(",", ""))
+            self.assertTrue(days)
+            start, end = min(days), max(days)
+            self.assertEqual(set(days), {start + timedelta(days=index) for index in range((end - start).days + 1)})
+            expected = f"{len(days):,} days from {start} through {end}, with {sum(days.values()):,} contributions."
+            self.assertTrue(document.find("svg:desc", NS).text.startswith(expected))
+            themes.append(days)
+        self.assertEqual(*themes)
