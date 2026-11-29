@@ -34,7 +34,10 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 [Try the abundance demo](https://vxxqv.github.io/openomicsbench/abundance.html) · [Try a worked RNA-seq example](https://github.com/vxxqv/openomicsbench#try-one-rna-seq-study) · [Read the documentation](https://github.com/vxxqv/openomicsbench/tree/main/docs)
 
-[Table Contract Check](https://github.com/vxxqv/table-contract-check) checks whether a rerun changed a CSV result table. It compares rows by key and applies documented numeric tolerances in CI.
+## Software and games
+
+- [Rational Route](https://vxxqv.github.io/rational-route/) is a daily puzzle about reaching an exact fraction. Play today's board or try unlimited practice. [Source](https://github.com/vxxqv/rational-route)
+- [Table Contract Check](https://github.com/vxxqv/table-contract-check) checks whether a rerun changed a CSV result table. It compares rows by key and applies documented numeric tolerances in CI.
 
 ## Research methods
 
