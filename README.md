@@ -128,9 +128,11 @@ The [single-cell handoff tutorial](https://vxxqv.github.io/guides/single-cell-ha
   <img src="assets/contribution-bridge-light.svg" alt="Three-dimensional contribution bridge with one colored brick stack per day since June 14, 2026.">
 </picture>
 
-The bridge refreshes daily from my [public GitHub contribution calendar](https://github.com/users/vxxqv/contributions).
+The bridge starts on the day I joined GitHub and shows a daily snapshot of the counts visible to signed-out visitors. The latest day is marked on the graphic, and its count may change before the next refresh. [Open GitHub’s rolling 12-month contribution calendar](https://github.com/users/vxxqv/contributions).
 
-[![vxxqv's GitHub contributions as a night sky](https://gitshine.com/card/vxxqv?layout=sky)](https://gitshine.com/stats/vxxqv)
+GitShine’s night sky shows the last 12 months using its own refresh schedule.
+
+[![vxxqv's last 12 months of GitHub contributions as a night sky](https://gitshine.com/card/vxxqv?layout=sky)](https://gitshine.com/stats/vxxqv)
 
 ## Get in touch
 

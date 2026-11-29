@@ -1,6 +1,8 @@
 # Verify the contribution bridge
 
-The profile README displays a transparent SVG with light and dark variants. The bridge uses the public GitHub contribution calendar, starting on the day the account was created. Each tile represents one calendar day.
+The profile README displays a transparent SVG with light and dark variants. Each tile represents one calendar day, starting on the account creation date returned by GitHub. The generator reads the counts GitHub shows to signed-out visitors. Depending on the profile’s visibility settings, GitHub can include anonymized private or internal contributions in those counts. [GitHub contribution visibility settings](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/manage-visibility-settings-for-private-contributions-and-achievements).
+
+The end date in the bridge is the latest calendar day returned at the time of the refresh. The profile calendar and the GitShine card each show a rolling 12-month window. GitShine refreshes on its own schedule and GitHub may cache the card. [GitShine card refresh information](https://gitshine.com/readme-stats).
 
 ## Refresh the artwork
 
@@ -10,7 +12,7 @@ From the repository root, run this command with Python 3.12 or newer and an inte
 python scripts/build_contribution_bridge.py vxxqv
 ```
 
-The generator writes `assets/contribution-bridge-light.svg` and `assets/contribution-bridge-dark.svg`. Open either file in a browser to inspect the result. The **Refresh contribution bridge** workflow runs daily at 03:17 UTC and can also be run from the Actions tab. It commits the two SVG files to the default branch when the artwork changes.
+The generator writes `assets/contribution-bridge-light.svg` and `assets/contribution-bridge-dark.svg`. Open either file in a browser to inspect the result. The **Refresh contribution bridge** workflow is scheduled daily at 03:17 UTC and can also be run from the Actions tab. It commits the two SVG files to the default branch when the artwork changes.
 
 ## Install and check
 
