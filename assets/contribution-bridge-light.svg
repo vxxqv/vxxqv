@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 690" role="img" aria-labelledby="title description">
 <title id="title">Contribution bridge for @vxxqv</title>
-<desc id="description">169 days from 2026-06-14 through 2026-11-29, with 5,113 contributions. Every brick stack represents one day.</desc>
+<desc id="description">170 days from 2026-06-14 through 2026-11-30, with 5,627 contributions. Every brick stack represents one day.</desc>
 <defs>
 <g id="brick-1">
 <polygon points="31.62,14.40 0.00,27.79 0.00,35.79 31.62,22.40" fill="#d5dde6" stroke="#9dabbc" stroke-width=".65"/>
@@ -272,7 +272,7 @@
 <g font-family="system-ui, sans-serif">
 <text x="54.00" y="61.00" fill="#1f2328" font-size="34" font-weight="720" text-anchor="start">Contribution bridge</text>
 <text x="54.00" y="88.00" fill="#59636e" font-size="17" font-weight="500" text-anchor="start">@vxxqv</text>
-<text x="1386.00" y="63.00" fill="#59636e" font-size="19" font-weight="500" text-anchor="end">Jun 14, 2026 – Nov 29, 2026</text>
+<text x="1386.00" y="63.00" fill="#59636e" font-size="19" font-weight="500" text-anchor="end">Jun 14, 2026 – Nov 30, 2026</text>
 <polyline points="54.00,104.00 1386.00,104.00" fill="none" stroke="#d1d9e0" stroke-width="1"/>
 <g transform="translate(421.31 152.46) scale(0.97610)" stroke-linejoin="round">
 <use href="#brick-3" x="0.00" y="0.00"><title>2026-06-14 · 28 contributions</title></use>
@@ -434,6 +434,7 @@
 <use href="#brick-2" x="578.00" y="360.00"><title>2026-11-12 · 19 contributions</title></use>
 <use href="#brick-3" x="646.00" y="360.00"><title>2026-11-18 · 26 contributions</title></use>
 <use href="#brick-1" x="714.00" y="360.00"><title>2026-11-24 · 14 contributions</title></use>
+<use href="#brick-7" x="782.00" y="360.00"><title>2026-11-30 · 514 contributions</title></use>
 <use href="#brick-4" x="476.00" y="374.40"><title>2026-11-07 · 38 contributions</title></use>
 <use href="#brick-2" x="544.00" y="374.40"><title>2026-11-13 · 21 contributions</title></use>
 <use href="#brick-3" x="612.00" y="374.40"><title>2026-11-19 · 33 contributions</title></use>
