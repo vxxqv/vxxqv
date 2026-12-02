@@ -1,6 +1,6 @@
 # Vivaan Patni
 
-[![Repository checks](https://github.com/vxxqv/vxxqv/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vxxqv/vxxqv/actions/workflows/ci.yml)
+[![Repository checks](https://img.shields.io/github/actions/workflow/status/vxxqv/vxxqv/ci.yml?style=flat-square&branch=main&label=checks&labelColor=263548&logo=github)](https://github.com/vxxqv/vxxqv/actions/workflows/ci.yml)
 
 [Verification and examples](docs/verification.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
@@ -23,12 +23,12 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 **[OpenOmicsBench](https://github.com/vxxqv/openomicsbench)** is an offline collection of omics benchmarks and tools for testing bioinformatics workflows. It includes RNA-seq input packs, deterministic sequence fixtures, single-cell and genomic interval data, and reports that make checks traceable.
 
-[![OpenOmicsBench GitHub release](https://img.shields.io/github/v/release/vxxqv/openomicsbench?style=flat-square&logo=github)](https://github.com/vxxqv/openomicsbench/releases)
-[![OpenOmicsBench on PyPI](https://img.shields.io/pypi/v/openomicsbench?style=flat-square&logo=pypi)](https://pypi.org/project/openomicsbench/)
-[![OpenOmicsBench on Bioconda](https://img.shields.io/conda/vn/bioconda/openomicsbench?style=flat-square&label=bioconda)](https://anaconda.org/bioconda/openomicsbench)
-[![OpenOmicsBench downloads on Bioconda](https://img.shields.io/conda/dn/bioconda/openomicsbench?style=flat-square&label=downloads)](https://anaconda.org/bioconda/openomicsbench)
-[![OpenOmicsBench Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.22551734-1682D4?style=flat-square&logo=zenodo)](https://doi.org/10.5281/zenodo.22551734)
-[![Explore the OpenOmicsBench website](https://img.shields.io/badge/explore-benchmark%20collection-254B5A?style=flat-square)](https://vxxqv.github.io/openomicsbench/)
+[![OpenOmicsBench GitHub release](https://img.shields.io/github/v/release/vxxqv/openomicsbench?style=flat-square&label=release&labelColor=263548&color=285B4D&logo=github)](https://github.com/vxxqv/openomicsbench/releases)
+[![OpenOmicsBench on PyPI](https://img.shields.io/pypi/v/openomicsbench?style=flat-square&label=PyPI&labelColor=263548&color=285B4D&logo=pypi&logoColor=white)](https://pypi.org/project/openomicsbench/)
+[![OpenOmicsBench on Bioconda](https://img.shields.io/conda/vn/bioconda/openomicsbench?style=flat-square&label=Bioconda&labelColor=263548&color=285B4D&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAABGdBTUEAALGPC%2FxhBQAAAAFzUkdCAK7OHOkAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAASZQTFRFAAAAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUAAFUA%2F%2F%2F%2FIGoXHwAAAGB0Uk5TAAACDkNRvuvOjTQDE19uzLNz%2FuN6S3t1yqtp1fX8mVS9kVlOKRAfofZ4AZXgCAcylFCjiW%2BEgDdHybvikwsh5Q3h5n6PkDlFl7dsBIscr%2FFxxbmGP0TG8JsPEfQqzeiM5clGpAAAAAFiS0dEYbKwTIYAAAAJcEhZcwAALiMAAC4jAXilP3YAAADiSURBVBjTPY%2FXQsJQEER3AQGDVDVBSRQLScSLgthIQATs0q1YcP7%2FK7wJ4uPM7s7OISIOBEML4Uh0UYkxSclL8UQylY4gs7wSZG%2B%2BqmrZtfWcDhgb0uHN%2FNb2zm7BDFk2jL0iFfZFSil5qweaDXFICa1cCXhhxKUjoErHJ6dnvpbx5zZq5Lj1xswgvnDRJEeUL%2F%2BNFtrUubq%2BmZ%2Fc6siSenf%2F8PgXagFd6vUHtcrsbdqGqxAP3dH46dk0Xywdhlokbgyd18GbEF7194mszh9a%2BDMDSDh1wj5v7Kv6PZ0mf3z8X%2Fx0Igo%2BMu48AAAAJXRFWHRkYXRlOmNyZWF0ZQAyMDE3LTA2LTI5VDE1OjE4OjMwKzAwOjAwV80%2BNwAAACV0RVh0ZGF0ZTptb2RpZnkAMjAxNy0wNi0yOVQxNToxODozMCswMDowMCaQhosAAABGdEVYdHNvZnR3YXJlAEltYWdlTWFnaWNrIDYuNy44LTkgMjAxNC0wNS0xMiBRMTYgaHR0cDovL3d3dy5pbWFnZW1hZ2ljay5vcmfchu0AAAAAGHRFWHRUaHVtYjo6RG9jdW1lbnQ6OlBhZ2VzADGn%2F7svAAAAGHRFWHRUaHVtYjo6SW1hZ2U6OmhlaWdodAAxOTIPAHKFAAAAF3RFWHRUaHVtYjo6SW1hZ2U6OldpZHRoADE5MtOsIQgAAAAZdEVYdFRodW1iOjpNaW1ldHlwZQBpbWFnZS9wbmc%2FslZOAAAAF3RFWHRUaHVtYjo6TVRpbWUAMTQ5ODc0OTUxMIoEKPEAAAAPdEVYdFRodW1iOjpTaXplADBCQpSiPuwAAABWdEVYdFRodW1iOjpVUkkAZmlsZTovLy9tbnRsb2cvZmF2aWNvbnMvMjAxNy0wNi0yOS8wYzVmMmUzYWVlM2IwY2Q4N2RmYTRiZGIwMDI5ZjIwYi5pY28ucG5nYkDjOwAAAABJRU5ErkJggg%3D%3D)](https://anaconda.org/bioconda/openomicsbench)
+[![OpenOmicsBench downloads on Bioconda](https://img.shields.io/conda/dn/bioconda/openomicsbench?style=flat-square&label=downloads&labelColor=263548&color=285B4D)](https://anaconda.org/bioconda/openomicsbench)
+[![OpenOmicsBench Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.22551734-285B4D?style=flat-square&labelColor=263548&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.22551734)
+[![Explore the OpenOmicsBench website](https://img.shields.io/badge/Explore%20benchmarks-263548?style=flat-square)](https://vxxqv.github.io/openomicsbench/)
 
 [Compare two score reports](https://vxxqv.github.io/openomicsbench/demo.html) · [Try the abundance demo](https://vxxqv.github.io/openomicsbench/abundance.html) · [Try a worked RNA-seq example](https://github.com/vxxqv/openomicsbench#try-one-rna-seq-study) · [Read the documentation](https://github.com/vxxqv/openomicsbench/tree/main/docs)
 
@@ -70,33 +70,34 @@ The [single-cell handoff tutorial](https://vxxqv.github.io/guides/single-cell-ha
 
 ## Languages and research tools
 
-**Most of my research code:**
+**Main languages**
 
-![Python](https://img.shields.io/badge/Python-research%20software-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-data%20analysis-276DC3?style=flat-square&logo=r&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-computing-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](assets/badges/python.svg)
+![R](assets/badges/r.svg)
+![C++](assets/badges/cpp.svg)
+![JavaScript](assets/badges/javascript.svg)
+![HTML](assets/badges/html.svg)
+![Go](assets/badges/go.svg)
 
-**Also comfortable in:**
+**Other languages**
 
-![Bash](https://img.shields.io/badge/Bash-shell%20scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-programming-000000?style=flat-square&logo=rust&logoColor=white)
-![Julia](https://img.shields.io/badge/Julia-scientific%20computing-9558B2?style=flat-square&logo=julia&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-data%20queries-336791?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-used%20in%20projects-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-used%20in%20projects-E34F26?style=flat-square&logo=html5&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-used%20in%20projects-0076A8?style=flat-square)
-![PowerShell](https://img.shields.io/badge/PowerShell-used%20in%20projects-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Perl](https://img.shields.io/badge/Perl-used%20in%20projects-39457E?style=flat-square&logo=perl&logoColor=white)
-![Common Workflow Language](https://img.shields.io/badge/CWL-used%20in%20projects-6B5B95?style=flat-square)
-![TeX](https://img.shields.io/badge/TeX-research%20writing-008080?style=flat-square&logo=latex&logoColor=white)
+![Bash](assets/badges/bash.svg)
+![Rust](assets/badges/rust.svg)
+![Julia](assets/badges/julia.svg)
+![SQL](assets/badges/sql.svg)
+![MATLAB](assets/badges/matlab.svg)
+![PowerShell](assets/badges/powershell.svg)
+![Perl](assets/badges/perl.svg)
+![TeX / LaTeX](assets/badges/tex.svg)
 
 **Workflows and model formats**
 
-![Snakemake](https://img.shields.io/badge/Snakemake-workflows-0B5D4B?style=flat-square)
-![SBML](https://img.shields.io/badge/SBML-systems%20biology%20models-0B5D4B?style=flat-square)
-![JAX](https://img.shields.io/badge/JAX-numerical%20computing-0B5D4B?style=flat-square)
-![Computer Algebra Systems](https://img.shields.io/badge/Computer%20Algebra%20Systems-0B5D4B?style=flat-square)
-![Topology](https://img.shields.io/badge/Topology-0B5D4B?style=flat-square)
+![Snakemake](assets/badges/snakemake.svg)
+![CWL](assets/badges/cwl.svg)
+![SBML](assets/badges/sbml.svg)
+![JAX](assets/badges/jax.svg)
+![Computer Algebra Systems](https://img.shields.io/badge/Computer%20Algebra%20Systems-263548?style=flat-square)
+![Topology](https://img.shields.io/badge/Topology-263548?style=flat-square)
 
 ## GitHub activity
 
