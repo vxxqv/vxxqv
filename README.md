@@ -14,12 +14,10 @@ I work across computational biology, mathematical biology and pure mathematics. 
 
 ## Research
 
-- **RNA and gene regulation:** synonymous sequence spaces, RNA structure, perturbation experiments and transcriptional response.
-- **Cancer and cell states:** single-cell and spatial transcriptomics, glioblastoma tissue geometry, and synthetic ctDNA decision-model simulations.
-- **Protein science:** bacteriocin sequence and activity analyses, protein architecture, oligomeric-state evolution and structural bioinformatics.
-- **Neuroscience and systems biology:** stochastic neurogenesis, glutamate uptake, synaptic signalling, reaction-network simulations and bioelectric tissue models.
-- **Mathematics:** graph and spectral methods, persistent topology and Hodge theory, molecular geometry, algebraic methods, numerical analysis and polynomial-root geometry.
-- **Research practice:** exact enumeration where feasible, independent implementation checks, held-out evaluation, sensitivity analysis, data provenance and reproducible releases.
+- **Gene regulation and cell states.** Paired RNA-seq, regulatory perturbations, and spatial patterns in glioblastoma. [Contrast Ledger](https://vxxqv.github.io/contrast-ledger/web/)
+- **Molecular structure and evolution.** RNA accessibility under coding constraints, protein oligomer evolution, and protein–ligand contacts across structures and trajectories. [PocketTrace](https://vxxqv.github.io/pockettrace/web/)
+- **Computational neuroscience.** Stochastic neurogenesis and simulations of how release timing and uptake shape extracellular glutamate. [Glutamate release study](https://github.com/vxxqv/bursty-glutamate-uptake-simulation)
+- **Sampling and mathematics.** Genotype-diversity detection under matched-inclusion sampling and the geometry of polynomial lemniscates near clustered zeros. [Sampling study](https://github.com/vxxqv/p41-matched-inclusion-sampling) · [Lemniscate mergers](https://github.com/vxxqv/lemniscate-mergers)
 
 ## Main project · OpenOmicsBench
 
@@ -54,35 +52,21 @@ The [single-cell handoff tutorial](https://vxxqv.github.io/guides/single-cell-ha
 
 **Biological data and modelling**
 
-![Gene sequence analysis](https://img.shields.io/badge/gene%20sequences-FASTA%20%26%20FASTQ-285943?style=flat-square)
-![RNA sequencing](https://img.shields.io/badge/transcriptomics-RNA--seq-285943?style=flat-square)
-![Single-cell analysis](https://img.shields.io/badge/transcriptomics-single--cell-285943?style=flat-square)
-![Spatial transcriptomics](https://img.shields.io/badge/transcriptomics-spatial-285943?style=flat-square)
-![Gene perturbation](https://img.shields.io/badge/gene%20regulation-CRISPRi-285943?style=flat-square)
-![Differential expression](https://img.shields.io/badge/analysis-differential%20expression-285943?style=flat-square)
-![Protein sequence analysis](https://img.shields.io/badge/proteins-sequence%20analysis-285943?style=flat-square)
-![Structural bioinformatics](https://img.shields.io/badge/proteins-structural%20bioinformatics-285943?style=flat-square)
-![Phylogenetic modelling](https://img.shields.io/badge/evolution-phylogenetic%20modelling-285943?style=flat-square)
-![Systems biology](https://img.shields.io/badge/systems%20biology-pathway%20models-285943?style=flat-square)
-![ctDNA simulation](https://img.shields.io/badge/ctDNA-simulation-285943?style=flat-square)
-![Gene co-expression networks](https://img.shields.io/badge/genes-co--expression%20networks-285943?style=flat-square)
-![Synaptic signalling](https://img.shields.io/badge/neuroscience-synaptic%20signalling-285943?style=flat-square)
-![Bioelectric models](https://img.shields.io/badge/tissue-bioelectric%20models-285943?style=flat-square)
+![Paired RNA-seq](https://img.shields.io/badge/Paired%20RNA--seq-285943?style=flat-square)
+![Differential expression](https://img.shields.io/badge/Differential%20expression-285943?style=flat-square)
+![Single-cell & spatial transcriptomics](https://img.shields.io/badge/Single--cell%20%26%20spatial%20transcriptomics-285943?style=flat-square)
+![Perturbation analysis](https://img.shields.io/badge/Perturbation%20analysis-285943?style=flat-square)
+![Structural bioinformatics](https://img.shields.io/badge/Structural%20bioinformatics-285943?style=flat-square)
+![Molecular dynamics analysis](https://img.shields.io/badge/Molecular%20dynamics%20analysis-285943?style=flat-square)
 
 **Mathematics, statistics and validation**
 
-![Stochastic modelling](https://img.shields.io/badge/mathematics-stochastic%20models-465A87?style=flat-square)
-![Gillespie simulation](https://img.shields.io/badge/simulation-Gillespie%20SSA-465A87?style=flat-square)
-![Dynamical systems](https://img.shields.io/badge/mathematics-dynamical%20systems-465A87?style=flat-square)
-![Graph and spectral methods](https://img.shields.io/badge/mathematics-graph%20%26%20spectral%20methods-465A87?style=flat-square)
-![Molecular geometry](https://img.shields.io/badge/mathematics-molecular%20geometry-465A87?style=flat-square)
-![Persistent homology](https://img.shields.io/badge/topology-persistent%20homology-465A87?style=flat-square)
-![Hodge theory](https://img.shields.io/badge/topology-Hodge%20Laplacians-465A87?style=flat-square)
-![Exact enumeration](https://img.shields.io/badge/computation-exact%20enumeration-465A87?style=flat-square)
-![Computer algebra](https://img.shields.io/badge/mathematics-computer%20algebra-465A87?style=flat-square)
-![Held-out validation](https://img.shields.io/badge/validation-held--out%20testing-465A87?style=flat-square)
-![Sensitivity analysis](https://img.shields.io/badge/validation-sensitivity%20analysis-465A87?style=flat-square)
-![Reproducible research](https://img.shields.io/badge/research-reproducible%20workflows-465A87?style=flat-square)
+![Sampling design](https://img.shields.io/badge/Sampling%20design-465A87?style=flat-square)
+![Stochastic modelling](https://img.shields.io/badge/Stochastic%20modelling-465A87?style=flat-square)
+![Exact enumeration](https://img.shields.io/badge/Exact%20enumeration-465A87?style=flat-square)
+![Sensitivity analysis](https://img.shields.io/badge/Sensitivity%20analysis-465A87?style=flat-square)
+![Held-out evaluation](https://img.shields.io/badge/Held--out%20evaluation-465A87?style=flat-square)
+![Reproducibility checks](https://img.shields.io/badge/Reproducibility%20checks-465A87?style=flat-square)
 
 ## Languages and research tools
 
@@ -111,15 +95,8 @@ The [single-cell handoff tutorial](https://vxxqv.github.io/guides/single-cell-ha
 ![Snakemake](https://img.shields.io/badge/Snakemake-workflows-0B5D4B?style=flat-square)
 ![SBML](https://img.shields.io/badge/SBML-systems%20biology%20models-0B5D4B?style=flat-square)
 ![JAX](https://img.shields.io/badge/JAX-numerical%20computing-0B5D4B?style=flat-square)
-
-**Computer algebra, topology and formal methods**
-
-![Macaulay2](https://img.shields.io/badge/Macaulay2-computer%20algebra-6D4B8E?style=flat-square)
-![OSCAR](https://img.shields.io/badge/OSCAR-Julia%20computer%20algebra-6D4B8E?style=flat-square)
-![GUDHI](https://img.shields.io/badge/GUDHI-topological%20data%20analysis-6D4B8E?style=flat-square)
-![Ripser](https://img.shields.io/badge/Ripser-persistent%20homology-6D4B8E?style=flat-square)
-![Dionysus](https://img.shields.io/badge/Dionysus-persistent%20homology-6D4B8E?style=flat-square)
-![Lean 4](https://img.shields.io/badge/Lean%204-formal%20proofs-6D4B8E?style=flat-square)
+![Computer Algebra Systems](https://img.shields.io/badge/Computer%20Algebra%20Systems-0B5D4B?style=flat-square)
+![Topology](https://img.shields.io/badge/Topology-0B5D4B?style=flat-square)
 
 ## GitHub activity
 
