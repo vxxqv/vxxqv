@@ -4,6 +4,7 @@ from argparse import ArgumentParser
 from datetime import date, timedelta
 from html.parser import HTMLParser
 import json
+import os
 from pathlib import Path
 import re
 from urllib.error import URLError
@@ -55,6 +56,9 @@ class Calendar(HTMLParser):
 
 def fetch(url, accept="text/html"):
     request = Request(url, headers={"User-Agent": "GitHub-Contribution-Bridge", "Accept": accept})
+    if request.type == "https" and request.host == "api.github.com":
+        if token := os.getenv("GITHUB_TOKEN"):
+            request.add_unredirected_header("Authorization", f"Bearer {token}")
     with urlopen(request, timeout=30) as response:
         return response.read().decode("utf-8")
 
