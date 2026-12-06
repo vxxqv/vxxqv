@@ -18,6 +18,7 @@ jobs:
           python-version: "3.12"
       - name: Render the contribution bridge
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: python scripts/build_contribution_bridge.py "$GITHUB_USERNAME"
       - name: Publish the refreshed bridge
