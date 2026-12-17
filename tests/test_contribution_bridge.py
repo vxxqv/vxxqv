@@ -41,7 +41,9 @@ class ContributionBridgeTest(unittest.TestCase):
         self.assertEqual(history["days"], [["2025-12-31", 1], ["2026-01-01", 0], ["2026-01-02", 14]])
 
     def test_both_transparent_svgs_use_the_same_day_tiles(self):
-        history = {"login": "example", "days": [["2026-06-14", 0], ["2026-06-15", 27], ["2026-06-16", 560]]}
+        history = {"login": "example", "days": [
+            ["2026-06-14", 0], ["2026-06-15", 27], ["2026-06-16", 560], ["2026-06-17", 1],
+        ]}
         documents = [ElementTree.fromstring(render(history, theme)) for theme in ("light", "dark")]
         for document in documents:
             self.assertNotIn("style", document.attrib)
@@ -51,6 +53,7 @@ class ContributionBridgeTest(unittest.TestCase):
                 "2026-06-14 · 0 contributions": "#brick-0",
                 "2026-06-15 · 27 contributions": "#brick-3",
                 "2026-06-16 · 560 contributions": "#brick-7",
+                "2026-06-17 · 1 contribution": "#brick-1",
             })
         self.assertNotEqual(*(document.find(".//svg:text", NS).get("fill") for document in documents))
 
@@ -61,11 +64,13 @@ class ContributionBridgeTest(unittest.TestCase):
             days = {}
             for tile in document.findall(".//svg:use", NS):
                 label = tile.find("svg:title", NS).text
-                match = re.fullmatch(r"(\d{4}-\d{2}-\d{2}) · ([\d,]+) contributions", label)
+                match = re.fullmatch(r"(\d{4}-\d{2}-\d{2}) · ([\d,]+) (contributions?)", label)
                 self.assertIsNotNone(match, label)
                 day = date.fromisoformat(match[1])
                 self.assertNotIn(day, days)
-                days[day] = int(match[2].replace(",", ""))
+                count = int(match[2].replace(",", ""))
+                self.assertEqual(match[3], "contribution" if count == 1 else "contributions", label)
+                days[day] = count
             self.assertTrue(days)
             start, end = min(days), max(days)
             self.assertEqual(set(days), {start + timedelta(days=index) for index in range((end - start).days + 1)})
